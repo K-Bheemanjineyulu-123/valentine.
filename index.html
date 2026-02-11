@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Be My Valentine 💖</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            width: 320px;
+        }
+
+        h1 {
+            color: #ff4d6d;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        .no {
+            background-color: #ccc;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1 id="question">Hey Ramu 💕<br>Will you be my Valentine?</h1>
+
+    <div id="buttons">
+        <button class="yes" onclick="sayYes()">Yes 💖</button>
+        <button class="no" onclick="sayNo()">No 😜</button>
+    </div>
+
+    <h1 id="message" class="hidden">
+        Yayyyy Ramu! 💘🥰<br>
+        You just made me the happiest ❤️
+    </h1>
+</div>
+
+<script>
+    function sayYes() {
+        document.getElementById("question").classList.add("hidden");
+        document.getElementById("buttons").classList.add("hidden");
+        document.getElementById("message").classList.remove("hidden");
+    }
+
+    function sayNo() {
+        alert("No escape 😜 Try YES ❤️");
+    }
+</script>
+
+</body>
+</html>
